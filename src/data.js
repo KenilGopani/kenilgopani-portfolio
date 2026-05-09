@@ -1,0 +1,148 @@
+export const siteData = {
+  name: "Kenil Gopani",
+  title: "Software Engineer",
+  email: "kenilgopani21@gmail.com",
+  linkedin: "https://linkedin.com/in/kenilgopani",
+  github: "https://github.com/KenilGopani",
+  location: "San Francisco Bay Area",
+  typingPhrases: [
+    "Software Engineer",
+    "MS CSE @ SJSU",
+    "Full-Stack Developer",
+    "AI/ML Enthusiast",
+    "Ex-SWE Intern @ UL Solutions",
+    "Ex-Research Intern @ ISRO",
+  ],
+  about: [
+    'A <strong>Software Engineer</strong> and Master\'s candidate in Computer Software Engineering at <strong>San Jose State University</strong>, specializing in artificial intelligence, large language models, and machine learning.',
+    'With <strong>1.5+ years</strong> of experience developing scalable web applications using Java, Node.js, and cloud technologies. Previous roles at <strong>ProdSmiths Tech.</strong>, <strong>UL Solutions</strong>, and <strong>ISRO</strong> emphasize hands-on engineering, AI integration, and problem-solving.',
+    // 'Proficient in multiple programming languages and certified in C and Java, with multilingual fluency in English, Hindi, and Gujarati.',
+  ],
+  stats: [
+    { value: 1.5, suffix: "+", label: "Years Experience" },
+    { value: 5, suffix: "+", label: "Companies" },
+    { value: 10, suffix: "+", label: "Projects Built" },
+    { value: 5, suffix: "", label: "Certifications" },
+  ],
+  experience: [
+    {
+      role: "Software Engineer (Student Consultant)",
+      company: "Applied Engineering @ SJSU",
+      date: "Sep 2025 - Present",
+      location: "San Jose, CA",
+      bullets: [],
+      tags: [],
+    },
+    {
+      role: "Software Engineer Intern",
+      company: "UL Solutions",
+      date: "May 2025 - Aug 2025",
+      location: "Fremont, CA",
+      bullets: [
+        "Designed real-time distributed data processing system using Kafka and Flink for anomaly detection and device health monitoring",
+        "Built scalable backend APIs using Spring Boot and GraphQL, reducing data access latency by 35%",
+        "Deployed containerized microservices on AWS EKS with automated CI/CD and fault-tolerant stream processing",
+      ],
+      tags: ["Kafka", "Flink", "Spring Boot", "GraphQL", "AWS", "Docker", "Kubernetes"],
+    },
+    {
+      role: "Software Development Engineer",
+      company: "ProdSmiths Technology Solutions",
+      date: "Jul 2023 - Jul 2024",
+      location: "Mumbai, India",
+      bullets: [
+        "Developed backend services integrating optimized SQL pipelines with AI-based analysis using OpenAI GPT-4",
+        "Led a team of three implementing features for a debt collection system",
+        "Optimized API structure leading to 30% increase in processing speed",
+        "Achieved 92% test coverage with comprehensive unit and integration tests",
+      ],
+      tags: ["Spring Boot", "React.js", "Django", "Docker", "Redis", "PostgreSQL", "AWS"],
+    },
+    {
+      role: "Research & Development Intern",
+      company: "ISRO - Indian Space Research Organisation",
+      date: "Dec 2022 - Apr 2023",
+      location: "Ahmedabad, India",
+      bullets: [
+        "Created Relocatable Grid Modelling System using General Circulation Models for ocean state forecasting",
+        "Reduced processing time by 20% through efficient batch scheduling and parallel processing on HPC systems",
+        "Refined ocean state forecasts by 13%, aiding in better understanding of ocean dynamics",
+      ],
+      tags: ["Python", "Shell Scripting", "HPC", "Fortran", "netCDF"],
+    },
+    {
+      role: "Software Engineer Intern",
+      company: "Dharmsinh Desai University",
+      date: "Sep 2021 - Aug 2022",
+      location: "Nadiad, India",
+      bullets: [
+        "Developed distributed cloud infrastructure using agile, saving 17% developmental cost",
+        "Conducted code reviews for 3 cross-functional teams on a React/Node.js job portal",
+        "Implemented DevOps practices with Docker deployments via Jenkins CI/CD pipelines",
+      ],
+      tags: ["React", "Node.js", "Docker", "Jenkins", "Redis", "Kafka"],
+    },
+  ],
+  projects: [
+    {
+      title: "LaunchSmart | Agentic AI QA",
+      description: "Autonomous Code Review Agent using Next.js and the Vercel AI SDK, transforming standard LLM integrations into deterministic, multi-step agentic execution loops.",
+      features: [
+        "Integrated Model Context Protocol (MCP) to dynamically trigger GitHub API file traversals and fetch Jira context on-the-fly",
+        "Architected a Multi-modal Vision Pipeline running deterministic evaluations against raw UI screenshots and code diffs",
+        "Designed Multi-Tenant Auth Architecture leveraging Supabase OAuth for isolated 'Bring Your Own Key' (BYOK) configurations",
+      ],
+      tags: ["Next.js", "TypeScript", "MCP", "AI Agents", "Supabase OAuth", "PostgreSQL"],
+    },
+    {
+      title: "Intelligent Traffic Spike Mitigation",
+      description: "Cloud-native traffic protection system with real-time spike detection and adaptive throttling for system stability under bursty workloads.",
+      features: [
+        "Edge-level rate limiting with sliding-window and token-bucket strategies",
+        "Dynamic threshold tuning based on live CloudWatch metrics",
+        "Graceful degradation via AWS SQS queuing",
+      ],
+      tags: ["AWS API Gateway", "Lambda", "SQS", "DynamoDB", "CloudWatch"],
+    },
+    {
+      title: "AI-Powered Code Review Assistant",
+      description: "Intelligent multi-agent system analyzing Python code using AST parsing, style validation, and automated test execution.",
+      features: [
+        "Iterative fix pipeline with AI-generated code corrections",
+        "Structured review feedback and prioritized fix recommendations",
+        "Deployed on Cloud Run with persistent state in Cloud SQL",
+      ],
+      tags: ["Python", "Google ADK", "Gemini AI", "Cloud Run", "Cloud SQL"],
+    },
+    {
+      title: "Productivity & Wellness Analytics",
+      description: "End-to-end AI-driven platform tracking employee productivity metrics and correlating them with wellness data.",
+      features: [
+        "Personalized interventions to enhance well-being across teams",
+        "Azure B2C secure authentication integration",
+        "Docker, Kubernetes orchestration with NGINX load balancing",
+      ],
+      tags: ["React.js", "Spring Boot", "MongoDB", "Kafka", "Azure", "K8s"],
+    },
+  ],
+  skills: [
+    { icon: "⚡", title: "Languages", items: ["Java", "Python", "JavaScript", "TypeScript", "C++"] },
+    { icon: "🌐", title: "Web Technologies", items: ["Spring Boot", "Django", "React", "Node.js", "Express.js", "Next.js", "GraphQL", "REST APIs"] },
+    { icon: "🗄️", title: "Databases", items: ["PostgreSQL", "MySQL", "MongoDB", "Cassandra", "DynamoDB", "Redis"] },
+    { icon: "☁️", title: "Cloud & DevOps", items: ["AWS", "Docker", "Kubernetes", "Jenkins", "Kafka", "Linux", "Git", "TensorFlow"] },
+  ],
+  education: [
+    {
+      school: "San Jose State University",
+      degree: "Master of Science - Computer Software Engineering",
+      date: "Aug 2024 - May 2026",
+      courses: "Enterprise Distributed Systems, Software Systems Engineering, Enterprise Software Platforms, Data Mining",
+    },
+    {
+      school: "Dharmsinh Desai University",
+      degree: "Bachelor of Technology - Computer Engineering",
+      date: "Jul 2019 - May 2023",
+      courses: "Data Structures & Algorithms, Database Systems, Operating Systems, Computer Networks, Machine Learning",
+    },
+  ],
+};
